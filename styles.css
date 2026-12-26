@@ -93,7 +93,7 @@ svg { flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-li
 .brand { display: block; width: 10rem; }
 .menu { padding: .5rem; }
 .menu[aria-expanded="false"] .cross, .menu[aria-expanded="true"] .bars { display: none; }
-#navigation { display: flex; gap: 2rem; font-weight: 500; letter-spacing: .2em; color: #fff; }
+#navigation { display: flex; gap: 1rem; font-weight: 500; letter-spacing: .2em; color: #fff; }
 #navigation a { position: relative; }
 #navigation a::after {
   content: "";
