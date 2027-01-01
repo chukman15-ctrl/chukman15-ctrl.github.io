@@ -20,18 +20,25 @@
   src: url("assets/fonts/DMSans-SemiBold.ttf") format("truetype");
 }
 @font-face {
-  font-family: "Playfair Display";
+  font-family: "Fraunces";
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("assets/fonts/PlayfairDisplay-Regular.ttf") format("truetype");
+  src: url("assets/fonts/Fraunces-Regular.ttf") format("truetype");
 }
 @font-face {
-  font-family: "Playfair Display";
+  font-family: "Fraunces";
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url("assets/fonts/PlayfairDisplay-Bold.ttf") format("truetype");
+  src: url("assets/fonts/Fraunces-Bold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/Fraunces-Italic.ttf") format("truetype");
 }
 
 :root {
@@ -43,7 +50,7 @@
   --gold: #c8a96e;
   --muted: #8a8278;
   --paper: #f5f5f5;
-  --serif: "Playfair Display", Georgia, serif;
+  --serif: "Fraunces", Georgia, serif;
   --gutter: 1.5rem;
   --header: 4rem;
   --ease: cubic-bezier(.4,0,.2,1);
