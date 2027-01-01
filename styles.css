@@ -139,23 +139,10 @@ svg { flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-li
 .hero::before { content: ""; z-index: -1; background: linear-gradient(to top, rgba(0,0,0,.95), rgba(0,0,0,.55), rgba(0,0,0,.15)); }
 .hero-content { padding-block: calc(var(--header) + 2rem) 4rem; }
 .hero-row { display: flex; align-items: flex-end; gap: 3.5rem; }
-.title-block { flex: 1; min-width: 0; container-type: inline-size; }
+.title-block { flex: 1; min-width: 0; }
 .title-block .label { margin-bottom: 1rem; }
 h1, h2 { font-family: var(--serif); letter-spacing: -.025em; text-transform: uppercase; }
-@font-face {
-  font-family: "Agapito Display";
-  font-display: swap;
-  src: url("assets/fonts/agapito-display.woff") format("woff");
-}
-.hero #title {
-  font-family: "Agapito Display", var(--serif);
-  font-weight: 400;
-  font-size: min(11vw, 10rem);
-  font-size: min(18.8cqi, 10rem);
-  letter-spacing: normal;
-  line-height: 1;
-  color: #e4bc76;
-}
+.hero h1 { font-size: clamp(4rem, 12vw, 10rem); font-weight: 700; line-height: 1; }
 .tagline { margin-top: .75rem; color: rgba(245,245,245,.6); font: italic 1.25rem/1.75rem var(--serif); }
 .hero .byline { margin-top: 1rem; }
 .hero .byline span { color: rgba(245,245,245,.8); }
@@ -331,7 +318,7 @@ footer .byline span { color: var(--gold); }
   .cast-grid { grid-template-columns: repeat(5,minmax(0,1fr)); }
 }
 @media (max-width: 22rem) {
-  .hero #title { font-size: min(16vw, 4rem); font-size: min(18.8cqi, 4rem); }
+  .hero h1 { font-size: min(4rem, 19vw); }
   .cast-grid .card, .awards-grid .card { padding: 1rem .8rem; }
   .director { padding: 1.5rem; }
 }
